@@ -96,4 +96,4 @@ To get a public link with GitHub Pages: repository Settings, then Pages, then ch
 
 ## Licence
 
-Add a licence before publishing if you plan to share the code publicly, for example MIT.
+This project is licensed under the MIT Licence. See the [LICENSE](LICENSE) file for details.
