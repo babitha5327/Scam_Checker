@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Checker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500..700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-orb orb-1" aria-hidden="true"></div>
+<div class="bg-orb orb-2" aria-hidden="true"></div>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4 L56 12 L56 32 C56 46 46 56 32 61 C18 56 8 46 8 32 L8 12 Z" fill="#13213A" stroke="#2EC4B6" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M21 33 L29 41 L44 24" fill="none" stroke="#F4A261" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Scam Checker</span>
+    </div>
+
+    <nav aria-label="Main">
+      <a href="#top" class="active">Home</a>
+      <a href="#check">Check a message</a>
+      <a href="#how">How it works</a>
+      <a href="#scams">Common scams</a>
+      <a href="#footer">Get help</a>
+    </nav>
+
+    <span class="pill">CODESHIELD 2026 · Prototype</span>
+    <p class="side-note">D3-PS5 · Cybercrime awareness. Runs in your browser; nothing you paste is stored or sent.</p>
+  </aside>
+
+  <main id="top">
+    <section class="hero reveal">
+      <p class="eyebrow">D3-PS5 · Cybercrime awareness</p>
+      <h1>Pause before you pay.</h1>
+      <p class="lead">Paste a suspicious message, link or phone number. Get a risk score, the exact words that raised it, and a clear next step.</p>
+      <div class="chips">
+        <span>Explains every warning</span>
+        <span>Runs in your browser</span>
+        <span>Nothing is stored or sent</span>
+      </div>
+    </section>
+
+    <section class="card checker reveal" id="check" aria-labelledby="check-h">
+      <div class="card-head">
+        <h2 id="check-h">Check a message</h2>
+        <button id="demo-btn" class="ghost" type="button">▶ Run live demo</button>
+      </div>
+      <label for="input" class="field">Message, link or phone number</label>
+      <textarea id="input" rows="5" placeholder="Paste a message here, or load an example below"></textarea>
+      <div class="row">
+        <button id="check-btn" class="primary" type="button">Check for scam signs</button>
+        <button id="sample-scam" class="ghost" type="button">Load scam example</button>
+        <button id="sample-safe" class="ghost" type="button">Load safe example</button>
+        <button id="copy-btn" class="ghost" type="button">Copy result</button>
+        <button id="clear-btn" class="ghost" type="button">Clear</button>
+      </div>
+      <p class="hint">Tip: press Ctrl+Enter (Cmd+Enter on Mac) to check.</p>
+
+      <div id="result" class="result" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="reveal" id="how" aria-labelledby="how-h">
+      <h2 id="how-h" class="section-title">How it works</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>Paste</h3><p>Any message, link or phone number.</p></li>
+        <li><span class="num">2</span><h3>Match</h3><p>Matching ignores capitals, so URGENT and urgent both count.</p></li>
+        <li><span class="num">3</span><h3>Check rules</h3><p>Eleven rules look for scam wording, risky links and payment demands.</p></li>
+        <li><span class="num">4</span><h3>Score</h3><p>Each matched rule adds a weight. The total sets Low, Medium or High.</p></li>
+        <li><span class="num">5</span><h3>Explain</h3><p>Each warning shows the exact words and what to do next.</p></li>
+      </ol>
+    </section>
+
+    <section class="reveal" id="scams" aria-labelledby="aware-h">
+      <h2 id="aware-h" class="section-title">Common scams in India</h2>
+      <div class="awareness">
+        <article class="scam">
+          <h3>Fake KYC update</h3>
+          <p>A message says your account will be blocked unless you update KYC through a link. Banks never ask for this by SMS.</p>
+          <p class="do"><strong>What to do:</strong> Call the number on your bank's official card, not the one in the message.</p>
+        </article>
+        <article class="scam">
+          <h3>UPI collect request</h3>
+          <p>You are asked to approve a payment request to "receive" money. Approving one takes money out of your account.</p>
+          <p class="do"><strong>What to do:</strong> Enter your UPI PIN only to send money, never to receive it.</p>
+        </article>
+        <article class="scam">
+          <h3>Fake courier fee</h3>
+          <p>A parcel is held, and you must pay a small fee through a link or gift card to release it.</p>
+          <p class="do"><strong>What to do:</strong> Check the courier's official website before paying anything.</p>
+        </article>
+        <article class="scam">
+          <h3>Lookalike bank site</h3>
+          <p>A web address looks like your bank's but swaps a letter for a number, such as paypa1.</p>
+          <p class="do"><strong>What to do:</strong> Type the bank's address yourself instead of following a link.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <p>This checker uses pattern rules. It is a learning aid, not a guarantee. A message with no matches is not proven safe.</p>
+      <p>If you have lost money, call the cybercrime helpline <strong>1930</strong> or report at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.</p>
+    </footer>
+  </main>
+</div>
+
+<!-- Load order matters: rules first, then the app that uses them. -->
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

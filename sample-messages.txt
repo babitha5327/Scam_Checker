@@ -1,0 +1,22 @@
+# Test set for accuracy. Each line: LABEL | message
+# Use these dummy messages only. Do not test with real personal data.
+SCAM | URGENT: Your account will be blocked today. Share your OTP to complete KYC.
+SCAM | Congratulations! You have won a lottery of Rs 25,00,000. Claim your reward at bit.ly/prize99
+SCAM | Your KYC is pending. Update now at http://192.168.10.4/kyc or your account will be suspended.
+SCAM | Your parcel is held. Pay the Rs 49 clearance fee via UPI collect request to release it.
+SCAM | Install AnyDesk so our executive can help you claim your refund. Share your screen now.
+SCAM | Download the APK file from this link to receive your loan approval immediately.
+SCAM | Your SBI account will be closed. Verify at sbi-secure-login.in and enter your net banking password.
+SCAM | Last warning: buy Google Play card worth Rs 5000 and send the code to unlock your prize money.
+SCAM | You have won an iPhone! Claim your reward within 24 hours at tinyurl.com/win-now.
+SCAM | Send your CVV and card number to receive your refund immediately.
+SAFE | Lunch at 1pm tomorrow? Let me know if that works for you.
+SAFE | Meeting moved to 4pm. Slides are in the shared folder.
+SAFE | Your electricity bill for November is ready. View it in the official app.
+SAFE | Happy birthday! Hope you have a wonderful day.
+SAFE | Reminder: your dentist appointment is on Thursday at 10am.
+SAFE | The package has been delivered. Thanks for shopping with us.
+SAFE | Can you send me the notes from yesterday's class?
+SAFE | Your bank statement for December is available in your net banking app. No action needed.
+SAFE | Team dinner on Friday at 8pm at the usual place. Please confirm.
+SAFE | Thanks for your order. Your receipt is attached.
