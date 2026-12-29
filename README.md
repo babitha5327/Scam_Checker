@@ -81,18 +81,6 @@ Open `rules.js` and add an entry:
 - Some normal messages that use words like "urgent" can be flagged.
 - For real money loss, call the cybercrime helpline 1930 or report at https://cybercrime.gov.in
 
-## Publish on GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Scam Checker prototype"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/scam-checker.git
-git push -u origin main
-```
-
-To get a public link with GitHub Pages: repository Settings, then Pages, then choose "Deploy from a branch", branch `main`, folder `/ (root)`.
 
 ## Licence
 
